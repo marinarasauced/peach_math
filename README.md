@@ -11,14 +11,14 @@ algebra with portable host/device qualifiers (`PEACH_HD`).
 
 | Header                        | Contents                                                                                                       |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| `peach_math/math.hpp`         | Umbrella header including all modules                                                                          |
-| `peach_math/qualifiers.hpp`   | Portable CUDA / C++ qualifiers (`PEACH_HD`, `PEACH_FORCEINLINE`, `PEACH_UNROLL`, `PEACH_SINCOS*`)              | 
-| `peach_math/algebraic.hpp`    | `Algebraic` concept and derived operators (`-`, `+=`, `-=`, scalar `*`)                                        |
-| `peach_math/scalar.hpp`       | Scalar utilities (`clamp`)                                                                                     |
-| `peach_math/algebra_linear/`  | `Vector3`, `Matrix3`, `Symmetric3` / `Ldl3`, and `Symmetric6` / `Ldl6`                                         |
-| `peach_math/algebra_spatial/` | `Spatial6` (`Motion6`, `Force6`) and Plücker transforms (`Transform`, `JointTransform`)                        |
-| `peach_math/quaternion.hpp`   | Unit `Quaternion` (exponential map, rotation-matrix conversion, integration)                                   |
-| `peach_math/rotation.hpp`     | `Axis`, `AxisRotation`, symmetric congruence transforms, and `SO(3)` maps (`exp`, `log`, `Gamma_1`, `Gamma_2`) |
+| `math.hpp`         | Umbrella header including all modules                                                                          |
+| `qualifiers.hpp`   | Portable CUDA / C++ qualifiers (`PEACH_HD`, `PEACH_FORCEINLINE`, `PEACH_UNROLL`, `PEACH_SINCOS*`)              | 
+| `algebraic.hpp`    | `Algebraic` concept and derived operators (`-`, `+=`, `-=`, scalar `*`)                                        |
+| `scalar.hpp`       | Scalar utilities (`clamp`)                                                                                     |
+| `algebra_linear/`  | `Vector3`, `Matrix3`, `Symmetric3` / `Ldl3`, and `Symmetric6` / `Ldl6`                                         |
+| `algebra_spatial/` | `Spatial6` (`Motion6`, `Force6`) and Plücker transforms (`Transform`, `JointTransform`)                        |
+| `quaternion.hpp`   | Unit `Quaternion` (exponential map, rotation-matrix conversion, integration)                                   |
+| `rotation.hpp`     | `Axis`, `AxisRotation`, symmetric congruence transforms, and `SO(3)` maps (`exp`, `log`, `Gamma_1`, `Gamma_2`) |
 
 ## License
 
